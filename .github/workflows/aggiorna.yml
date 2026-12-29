@@ -1,0 +1,37 @@
+name: Aggiorna i bandi
+on:
+  schedule:
+    # Le 5:17 in inverno, le 6:17 in estate.
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: bandi
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node --test prove/*.test.mjs
+      - id: giro
+        run: |
+          esito=0
+          node aggiorna.mjs --elenco bandi.json --stato stato.json | tee giro.txt || esito=${PIPESTATUS[0]}
+          cat giro.txt >> "$GITHUB_STEP_SUMMARY"
+          echo "esito=$esito" >> "$GITHUB_OUTPUT"
+      - name: Salva l'elenco
+        run: |
+          git add bandi.json stato.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Bandi del $(TZ=Europe/Rome date +%F)"
+          git pull --rebase && git push
+      # Il controllo fallito fa partire l'email di GitHub: solo quando c'è qualcosa di nuovo da leggere.
+      - name: C'è un avviso
+        if: steps.giro.outputs.esito != '0'
+        run: grep AVVISO giro.txt; exit 1

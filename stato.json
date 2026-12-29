@@ -1,0 +1,43 @@
+{
+ "fonti": {
+  "inpa:fac37c6083cd4789bea279c2a50d02a4": {
+   "id": "pini",
+   "scade": "2027-01-22",
+   "posti": 3,
+   "pdf": "https://portale.inpa.gov.it/api/media/23e82572-c57b-48d1-a1ec-4aaddbe26700"
+  },
+  "inpa:d73989569aa049f5a2123a2cf9e03e9d": {
+   "id": "chieti",
+   "scade": "2027-01-21",
+   "posti": 1,
+   "pdf": "https://portale.inpa.gov.it/api/media/39cfa801-4914-4f9f-82da-458e93542267"
+  },
+  "inpa:22eacd883f994cf8a82286b80ae5baf5": {
+   "id": "ares",
+   "scade": "2027-01-10",
+   "posti": 51,
+   "pdf": "https://portale.inpa.gov.it/api/media/a01aaa2c-878f-4451-8bfb-69af8f5b5fcd"
+  },
+  "gu:26E06873": {
+   "id": "romagna",
+   "scade": "2027-01-14",
+   "posti": 1
+  },
+  "gu:26E06969": {
+   "id": "veneto",
+   "scade": "2027-01-14",
+   "posti": 23
+  },
+  "gu:26E07021": {
+   "id": "friuli",
+   "scade": "2027-01-21",
+   "posti": 14
+  },
+  "gu:26E06861": {
+   "id": "piemonte",
+   "scade": "2027-01-14",
+   "posti": 59
+  }
+ },
+ "avvisi": []
+}

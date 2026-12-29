@@ -1,0 +1,418 @@
+{
+ "versione": 1,
+ "aggiornati": "2026-12-29",
+ "bandi": [
+  {
+   "id": "ares",
+   "ente": "ARES Sardegna",
+   "posti": 51,
+   "regione": "Sardegna",
+   "scade": "2027-01-10",
+   "ora": "23:59",
+   "contratto": "Tempo indeterminato",
+   "requisiti": [
+    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia (L/SNT3), o titolo equipollente",
+    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
+   ],
+   "prove": [
+    [
+     "Scritta",
+     "21 su 30"
+    ],
+    [
+     "Pratica",
+     "14 su 20"
+    ],
+    [
+     "Orale",
+     "14 su 20"
+    ]
+   ],
+   "noteProve": [
+    "Prima della scritta può esserci una preselezione, se le domande sono molte."
+   ],
+   "domanda": "https://ares-sardegna.iscrizioneconcorsi.it/",
+   "come": [
+    "Online, con SPID o CIE.",
+    "Tassa di 9 €.",
+    "Si può concorrere per una sola azienda, da indicare nella domanda."
+   ],
+   "sedi": [
+    [
+     "ASL Sassari",
+     10
+    ],
+    [
+     "ASL Gallura",
+     8
+    ],
+    [
+     "ASL Nuoro",
+     7
+    ],
+    [
+     "ASL Oristano",
+     6
+    ],
+    [
+     "AOU Cagliari",
+     6
+    ],
+    [
+     "ASL Sulcis",
+     4
+    ],
+    [
+     "AOU Sassari",
+     4
+    ],
+    [
+     "ASL Ogliastra",
+     2
+    ],
+    [
+     "ASL Medio Campidano",
+     2
+    ],
+    [
+     "ASL Cagliari",
+     2
+    ]
+   ],
+   "url": "https://www.aressardegna.it/ap/pubblico-concorso-unificato-per-la-copertura-a-tempo-indeterminato-di-n-51-posti-di-tecnico-sanitario-di-radiologia-medica-da-destinare-alle-aziende-del-ssr-03365/"
+  },
+  {
+   "id": "piemonte",
+   "ente": "Azienda Zero Piemonte",
+   "posti": 59,
+   "regione": "Piemonte",
+   "scade": "2027-01-14",
+   "ora": "23:59",
+   "riaperto": true,
+   "contratto": "Tempo indeterminato",
+   "requisiti": [
+    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia (L/SNT3), o titolo equipollente",
+    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
+   ],
+   "prove": [
+    [
+     "Scritta",
+     "21 su 30"
+    ],
+    [
+     "Pratica",
+     "14 su 20"
+    ],
+    [
+     "Orale",
+     "14 su 20"
+    ]
+   ],
+   "domanda": "https://aziendazeropiemonte.iscrizioneconcorsi.it/",
+   "come": [
+    "Online, con SPID o CIE.",
+    "Tassa di 10 €, con pagoPA.",
+    "Si può concorrere per una sola azienda, da indicare nella domanda."
+   ],
+   "sedi": [
+    [
+     "ASL Alessandria",
+     15
+    ],
+    [
+     "AOU Novara",
+     10
+    ],
+    [
+     "AOU Alessandria",
+     8
+    ],
+    [
+     "ASL Vercelli",
+     6
+    ],
+    [
+     "ASL Torino 4",
+     3
+    ],
+    [
+     "ASL Cuneo 1",
+     3
+    ],
+    [
+     "AO Mauriziano",
+     3
+    ],
+    [
+     "ASL Città di Torino",
+     2
+    ],
+    [
+     "ASL Torino 3",
+     1
+    ],
+    [
+     "ASL Torino 5",
+     1
+    ],
+    [
+     "ASL Asti",
+     1
+    ],
+    [
+     "ASL Cuneo 2",
+     1
+    ],
+    [
+     "ASL VCO",
+     1
+    ],
+    [
+     "ASL Biella",
+     1
+    ],
+    [
+     "Città della Salute",
+     1
+    ],
+    [
+     "AO Cuneo",
+     1
+    ],
+    [
+     "San Luigi Orbassano",
+     1
+    ]
+   ],
+   "url": "https://www.aziendazero.piemonte.it/concorsiaz0/concorsi-pubblici/"
+  },
+  {
+   "id": "veneto",
+   "ente": "Azienda Zero Veneto",
+   "posti": 23,
+   "regione": "Veneto",
+   "scade": "2027-01-14",
+   "ora": "18:00",
+   "riserva": "Sono riservati 5 posti ai volontari delle Forze Armate, 3 a chi ha concluso il servizio civile e 2 alle categorie protette. Se mancano idonei, vanno agli altri candidati in graduatoria.",
+   "contratto": "Tempo indeterminato",
+   "requisiti": [
+    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia (L/SNT3), o titolo equipollente",
+    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
+   ],
+   "prove": [
+    [
+     "Scritta",
+     "21 su 30"
+    ],
+    [
+     "Pratica",
+     "14 su 20"
+    ],
+    [
+     "Orale",
+     "14 su 20"
+    ]
+   ],
+   "noteProve": [
+    "Prima della scritta può esserci una preselezione: passa un numero di candidati pari a 20 volte i posti."
+   ],
+   "domanda": "https://azeroveneto.concorsismart.it",
+   "come": [
+    "Online, sul portale dei concorsi di Azienda Zero.",
+    "Tassa di 15 €.",
+    "Si può concorrere per una sola azienda, da indicare nella domanda."
+   ],
+   "sedi": [
+    [
+     "AO Padova",
+     9
+    ],
+    [
+     "AOUI Verona",
+     4
+    ],
+    [
+     "Ulss 2 Marca Trevigiana",
+     3
+    ],
+    [
+     "Ulss 1 Dolomiti",
+     2
+    ],
+    [
+     "Ulss 3 Serenissima",
+     1
+    ],
+    [
+     "Ulss 4 Veneto Orientale",
+     1
+    ],
+    [
+     "Ulss 6 Euganea",
+     1
+    ],
+    [
+     "Ulss 9 Scaligera",
+     1
+    ],
+    [
+     "Iov",
+     1
+    ]
+   ],
+   "url": "https://aziendazero.concorsieavvisi.it/index.cfm?action=trasparenza.concorso&id=935"
+  },
+  {
+   "id": "romagna",
+   "ente": "AUSL Romagna",
+   "posti": 1,
+   "regione": "Emilia-Romagna",
+   "scade": "2027-01-14",
+   "ora": "23:59",
+   "riserva": "Il posto è riservato ai volontari delle Forze Armate. Se nessuno di loro è idoneo, va agli altri candidati in graduatoria.",
+   "contratto": "Tempo indeterminato",
+   "requisiti": [
+    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia (L/SNT3), o titolo equipollente",
+    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
+   ],
+   "prove": [
+    [
+     "Scritta",
+     "21 su 30"
+    ],
+    [
+     "Pratica",
+     "14 su 20"
+    ],
+    [
+     "Orale",
+     "14 su 20"
+    ]
+   ],
+   "domanda": "https://concorsi-gru.progetto-sole.it/exec/htmls/static/whrpx/login-concorsiweb/pxloginconc_grurer11401.html",
+   "come": [
+    "Online, sul portale dei concorsi della Regione.",
+    "Tassa di 10 €, con pagoPA."
+   ],
+   "url": "https://www.auslromagna.it/pubblicita-legale/selezioni-del-personale/concorsi-selezioni-romagna/concorsi-pubblici-assunzioni-tempo-indeterminato/tecnico-sanitario-di-radiologia-medica-area-dei-professionisti-della-salute-e-dei-funzionari-1"
+  },
+  {
+   "id": "chieti",
+   "ente": "Università di Chieti-Pescara",
+   "posti": 1,
+   "regione": "Abruzzo",
+   "scade": "2027-01-21",
+   "ora": "15:00",
+   "contratto": "Tempo indeterminato",
+   "requisiti": [
+    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia, triennale o magistrale",
+    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
+   ],
+   "prove": [
+    [
+     "Scritta",
+     "21 su 30"
+    ],
+    [
+     "Orale",
+     "21 su 30"
+    ]
+   ],
+   "noteProve": [
+    "Con più di 100 domande può esserci una preselezione: passano i primi 60."
+   ],
+   "domanda": "https://pica.cineca.it/unich/2026-1decc-dnisc",
+   "come": [
+    "Online, sul portale PICA, anche con SPID o CIE.",
+    "Tassa di 10 €, con pagoPA."
+   ],
+   "sede": "Dipartimento di neuroscienze, imaging e scienze cliniche, Chieti",
+   "url": "https://pica.cineca.it/unich/2026-1decc-dnisc"
+  },
+  {
+   "id": "friuli",
+   "ente": "ARCS Friuli Venezia Giulia",
+   "posti": 14,
+   "regione": "Friuli Venezia Giulia",
+   "scade": "2027-01-21",
+   "ora": "23:59",
+   "contratto": "Tempo indeterminato",
+   "requisiti": [
+    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia (L/SNT3), o titolo equipollente",
+    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
+   ],
+   "prove": [
+    [
+     "Scritta",
+     "21 su 30"
+    ],
+    [
+     "Pratica",
+     "14 su 20"
+    ],
+    [
+     "Orale",
+     "14 su 20"
+    ]
+   ],
+   "noteProve": [
+    "Prima della scritta può esserci una preselezione, se le domande sono molte."
+   ],
+   "domanda": "https://arcssanitafvg.iscrizioneconcorsi.it/",
+   "come": [
+    "Online, con SPID o CIE.",
+    "Tassa di 15 €.",
+    "Si può concorrere per una sola azienda, da indicare nella domanda."
+   ],
+   "sedi": [
+    [
+     "Giuliano Isontina",
+     5
+    ],
+    [
+     "Friuli Centrale",
+     4
+    ],
+    [
+     "Friuli Occidentale",
+     3
+    ],
+    [
+     "CRO Aviano",
+     2
+    ]
+   ],
+   "url": "https://arcs.sanita.fvg.it/it/professionisti-e-fornitori/concorsi-avvisi-incarichi/concorsi-pubblici-12600"
+  },
+  {
+   "id": "pini",
+   "ente": "ASST Gaetano Pini CTO",
+   "posti": 3,
+   "regione": "Lombardia",
+   "scade": "2027-01-22",
+   "ora": "23:59",
+   "sede": "Milano",
+   "riserva": "Un posto è riservato ai volontari delle Forze Armate e uno a chi ha concluso il servizio civile. Se mancano idonei, vanno agli altri candidati in graduatoria.",
+   "contratto": "Tempo indeterminato",
+   "requisiti": [
+    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia (L/SNT3), o titolo equipollente",
+    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
+   ],
+   "prove": [
+    [
+     "Scritta",
+     "49 su 70"
+    ]
+   ],
+   "noteProve": [
+    "È l’unica prova: non ci sono pratica e orale."
+   ],
+   "domanda": "https://asst-pini-cto.iscrizioneconcorsi.it/",
+   "come": [
+    "Online, con SPID o CIE.",
+    "Tassa di 15 €, con pagoPA."
+   ],
+   "url": "https://www.asst-pini-cto.it/it/concorsi/concorso-pubblico-titoli-ed-esami-copertura-tempo-7"
+  }
+ ]
+}
