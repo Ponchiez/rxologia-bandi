@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornati": "2026-12-29",
+ "aggiornati": "2026-12-28",
  "bandi": [
   {
    "id": "ares",
@@ -304,51 +304,9 @@
    "scade": "2027-01-21",
    "ora": "23:59",
    "contratto": "Tempo indeterminato",
-   "requisiti": [
-    "Laurea in Tecniche di radiologia medica, per immagini e radioterapia (L/SNT3), o titolo equipollente",
-    "Iscrizione all’albo dei tecnici sanitari di radiologia medica"
-   ],
-   "prove": [
-    [
-     "Scritta",
-     "21 su 30"
-    ],
-    [
-     "Pratica",
-     "14 su 20"
-    ],
-    [
-     "Orale",
-     "14 su 20"
-    ]
-   ],
-   "noteProve": [
-    "Prima della scritta può esserci una preselezione, se le domande sono molte."
-   ],
-   "domanda": "https://arcssanitafvg.iscrizioneconcorsi.it/",
-   "come": [
-    "Online, con SPID o CIE.",
-    "Tassa di 15 €.",
-    "Si può concorrere per una sola azienda, da indicare nella domanda."
-   ],
-   "sedi": [
-    [
-     "Giuliano Isontina",
-     5
-    ],
-    [
-     "Friuli Centrale",
-     4
-    ],
-    [
-     "Friuli Occidentale",
-     3
-    ],
-    [
-     "CRO Aviano",
-     2
-    ]
-   ],
+   "requisiti": [],
+   "prove": [],
+   "come": [],
    "url": "https://arcs.sanita.fvg.it/it/professionisti-e-fornitori/concorsi-avvisi-incarichi/concorsi-pubblici-12600"
   },
   {
